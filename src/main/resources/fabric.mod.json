@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "rublelife",
+  "version": "${version}",
+  "name": "Жизнь в рублях (RubleLife)",
+  "description": "Мод про заработок рублей и улучшение жизни для Minecraft 1.21.1: уютная лесная ферма с хозяйством, рекой и мостом, средневековый рынок и кольцевой европейский город с квартирами, кредитами, магазином, больницей и казино.",
+  "authors": [
+    "RubleLife Team"
+  ],
+  "license": "MIT",
+  "icon": "assets/rublelife/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "ru.rublelife.RubleLifeMod"
+    ],
+    "client": [
+      "ru.rublelife.client.RubleLifeClient"
+    ]
+  },
+  "mixins": [
+    "rublelife.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
